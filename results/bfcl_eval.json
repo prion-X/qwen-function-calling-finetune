@@ -1,0 +1,1386 @@
+[
+  {
+    "label": "base_simple",
+    "num_cases": 20,
+    "function_accuracy": 0.0,
+    "argument_accuracy": 0.95,
+    "exact_match": 0.0,
+    "avg_time_s": 1.4,
+    "results": [
+      {
+        "function_match": false,
+        "arg_match": true,
+        "arg_score": 0.667,
+        "exact_match": false,
+        "predicted_funcs": [
+          "name"
+        ],
+        "gt_funcs": [
+          "calculate_triangle_area"
+        ],
+        "id": "simple_python_0",
+        "elapsed_s": 2.0
+      },
+      {
+        "function_match": false,
+        "arg_match": true,
+        "arg_score": 1.0,
+        "exact_match": false,
+        "predicted_funcs": [
+          "name"
+        ],
+        "gt_funcs": [
+          "math.factorial"
+        ],
+        "id": "simple_python_1",
+        "elapsed_s": 0.9
+      },
+      {
+        "function_match": false,
+        "arg_match": true,
+        "arg_score": 0.667,
+        "exact_match": false,
+        "predicted_funcs": [
+          "name"
+        ],
+        "gt_funcs": [
+          "math.hypot"
+        ],
+        "id": "simple_python_2",
+        "elapsed_s": 1.2
+      },
+      {
+        "function_match": false,
+        "arg_match": true,
+        "arg_score": 1.0,
+        "exact_match": false,
+        "predicted_funcs": [
+          "name"
+        ],
+        "gt_funcs": [
+          "algebra.quadratic_roots"
+        ],
+        "id": "simple_python_3",
+        "elapsed_s": 1.5
+      },
+      {
+        "function_match": false,
+        "arg_match": true,
+        "arg_score": 1.0,
+        "exact_match": false,
+        "predicted_funcs": [
+          "name"
+        ],
+        "gt_funcs": [
+          "solve_quadratic_equation"
+        ],
+        "id": "simple_python_4",
+        "elapsed_s": 1.5
+      },
+      {
+        "function_match": false,
+        "arg_match": true,
+        "arg_score": 1.0,
+        "exact_match": false,
+        "predicted_funcs": [
+          "name"
+        ],
+        "gt_funcs": [
+          "solve_quadratic"
+        ],
+        "id": "simple_python_5",
+        "elapsed_s": 1.8
+      },
+      {
+        "function_match": false,
+        "arg_match": true,
+        "arg_score": 1.0,
+        "exact_match": false,
+        "predicted_funcs": [
+          "name"
+        ],
+        "gt_funcs": [
+          "solve_quadratic"
+        ],
+        "id": "simple_python_6",
+        "elapsed_s": 1.4
+      },
+      {
+        "function_match": false,
+        "arg_match": true,
+        "arg_score": 1.0,
+        "exact_match": false,
+        "predicted_funcs": [
+          "name"
+        ],
+        "gt_funcs": [
+          "calculate_circumference"
+        ],
+        "id": "simple_python_7",
+        "elapsed_s": 1.2
+      },
+      {
+        "function_match": false,
+        "arg_match": true,
+        "arg_score": 0.5,
+        "exact_match": false,
+        "predicted_funcs": [
+          "name"
+        ],
+        "gt_funcs": [
+          "geometry.area_circle"
+        ],
+        "id": "simple_python_8",
+        "elapsed_s": 0.9
+      },
+      {
+        "function_match": false,
+        "arg_match": true,
+        "arg_score": 0.5,
+        "exact_match": false,
+        "predicted_funcs": [
+          "name"
+        ],
+        "gt_funcs": [
+          "geometry.calculate_area_circle"
+        ],
+        "id": "simple_python_9",
+        "elapsed_s": 0.9
+      },
+      {
+        "function_match": false,
+        "arg_match": true,
+        "arg_score": 1.0,
+        "exact_match": false,
+        "predicted_funcs": [
+          "name"
+        ],
+        "gt_funcs": [
+          "calculate_area"
+        ],
+        "id": "simple_python_10",
+        "elapsed_s": 1.4
+      },
+      {
+        "function_match": false,
+        "arg_match": true,
+        "arg_score": 1.0,
+        "exact_match": false,
+        "predicted_funcs": [
+          "name"
+        ],
+        "gt_funcs": [
+          "calculate_triangle_area"
+        ],
+        "id": "simple_python_11",
+        "elapsed_s": 1.2
+      },
+      {
+        "function_match": false,
+        "arg_match": true,
+        "arg_score": 0.5,
+        "exact_match": false,
+        "predicted_funcs": [
+          "name"
+        ],
+        "gt_funcs": [
+          "geometry.circumference"
+        ],
+        "id": "simple_python_12",
+        "elapsed_s": 1.0
+      },
+      {
+        "function_match": false,
+        "arg_match": true,
+        "arg_score": 0.667,
+        "exact_match": false,
+        "predicted_funcs": [
+          "name"
+        ],
+        "gt_funcs": [
+          "calculate_area_under_curve"
+        ],
+        "id": "simple_python_13",
+        "elapsed_s": 1.8
+      },
+      {
+        "function_match": false,
+        "arg_match": false,
+        "arg_score": 0.0,
+        "exact_match": false,
+        "predicted_funcs": [
+          "name"
+        ],
+        "gt_funcs": [
+          "calculate_derivative"
+        ],
+        "id": "simple_python_14",
+        "elapsed_s": 1.3
+      },
+      {
+        "function_match": false,
+        "arg_match": true,
+        "arg_score": 0.75,
+        "exact_match": false,
+        "predicted_funcs": [
+          "name"
+        ],
+        "gt_funcs": [
+          "integrate"
+        ],
+        "id": "simple_python_15",
+        "elapsed_s": 1.8
+      },
+      {
+        "function_match": false,
+        "arg_match": true,
+        "arg_score": 0.667,
+        "exact_match": false,
+        "predicted_funcs": [
+          "name"
+        ],
+        "gt_funcs": [
+          "calculus.derivative"
+        ],
+        "id": "simple_python_16",
+        "elapsed_s": 1.6
+      },
+      {
+        "function_match": false,
+        "arg_match": true,
+        "arg_score": 1.0,
+        "exact_match": false,
+        "predicted_funcs": [
+          "name"
+        ],
+        "gt_funcs": [
+          "get_prime_factors"
+        ],
+        "id": "simple_python_17",
+        "elapsed_s": 1.2
+      },
+      {
+        "function_match": false,
+        "arg_match": true,
+        "arg_score": 1.0,
+        "exact_match": false,
+        "predicted_funcs": [
+          "name"
+        ],
+        "gt_funcs": [
+          "number_analysis.prime_factors"
+        ],
+        "id": "simple_python_18",
+        "elapsed_s": 1.2
+      },
+      {
+        "function_match": false,
+        "arg_match": true,
+        "arg_score": 1.0,
+        "exact_match": false,
+        "predicted_funcs": [
+          "name"
+        ],
+        "gt_funcs": [
+          "math.gcd"
+        ],
+        "id": "simple_python_19",
+        "elapsed_s": 1.3
+      }
+    ],
+    "category": "simple"
+  },
+  {
+    "label": "ft_simple",
+    "num_cases": 20,
+    "function_accuracy": 0.0,
+    "argument_accuracy": 0.0,
+    "exact_match": 0.0,
+    "avg_time_s": 4.9,
+    "results": [
+      {
+        "function_match": false,
+        "arg_match": false,
+        "exact_match": false,
+        "id": "simple_python_0",
+        "elapsed_s": 4.7
+      },
+      {
+        "function_match": false,
+        "arg_match": false,
+        "exact_match": false,
+        "id": "simple_python_1",
+        "elapsed_s": 3.6
+      },
+      {
+        "function_match": false,
+        "arg_match": false,
+        "exact_match": false,
+        "id": "simple_python_2",
+        "elapsed_s": 4.6
+      },
+      {
+        "function_match": false,
+        "arg_match": false,
+        "exact_match": false,
+        "id": "simple_python_3",
+        "elapsed_s": 5.8
+      },
+      {
+        "function_match": false,
+        "arg_match": false,
+        "exact_match": false,
+        "id": "simple_python_4",
+        "elapsed_s": 5.7
+      },
+      {
+        "function_match": false,
+        "arg_match": false,
+        "exact_match": false,
+        "id": "simple_python_5",
+        "elapsed_s": 6.5
+      },
+      {
+        "function_match": false,
+        "arg_match": false,
+        "exact_match": false,
+        "id": "simple_python_6",
+        "elapsed_s": 5.4
+      },
+      {
+        "function_match": false,
+        "arg_match": false,
+        "exact_match": false,
+        "id": "simple_python_7",
+        "elapsed_s": 4.6
+      },
+      {
+        "function_match": false,
+        "arg_match": false,
+        "exact_match": false,
+        "id": "simple_python_8",
+        "elapsed_s": 3.7
+      },
+      {
+        "function_match": false,
+        "arg_match": false,
+        "exact_match": false,
+        "id": "simple_python_9",
+        "elapsed_s": 3.7
+      },
+      {
+        "function_match": false,
+        "arg_match": false,
+        "exact_match": false,
+        "id": "simple_python_10",
+        "elapsed_s": 4.5
+      },
+      {
+        "function_match": false,
+        "arg_match": false,
+        "exact_match": false,
+        "id": "simple_python_11",
+        "elapsed_s": 4.6
+      },
+      {
+        "function_match": false,
+        "arg_match": false,
+        "exact_match": false,
+        "id": "simple_python_12",
+        "elapsed_s": 3.9
+      },
+      {
+        "function_match": false,
+        "arg_match": false,
+        "exact_match": false,
+        "id": "simple_python_13",
+        "elapsed_s": 6.6
+      },
+      {
+        "function_match": false,
+        "arg_match": false,
+        "exact_match": false,
+        "id": "simple_python_14",
+        "elapsed_s": 4.8
+      },
+      {
+        "function_match": false,
+        "arg_match": false,
+        "exact_match": false,
+        "id": "simple_python_15",
+        "elapsed_s": 6.8
+      },
+      {
+        "function_match": false,
+        "arg_match": false,
+        "exact_match": false,
+        "id": "simple_python_16",
+        "elapsed_s": 5.1
+      },
+      {
+        "function_match": false,
+        "arg_match": false,
+        "exact_match": false,
+        "id": "simple_python_17",
+        "elapsed_s": 4.6
+      },
+      {
+        "function_match": false,
+        "arg_match": false,
+        "exact_match": false,
+        "id": "simple_python_18",
+        "elapsed_s": 4.6
+      },
+      {
+        "function_match": false,
+        "arg_match": false,
+        "exact_match": false,
+        "id": "simple_python_19",
+        "elapsed_s": 5.1
+      }
+    ],
+    "category": "simple"
+  },
+  {
+    "label": "base_multiple",
+    "num_cases": 20,
+    "function_accuracy": 0.0,
+    "argument_accuracy": 0.95,
+    "exact_match": 0.0,
+    "avg_time_s": 2.1,
+    "results": [
+      {
+        "function_match": false,
+        "arg_match": true,
+        "arg_score": 1.0,
+        "exact_match": false,
+        "predicted_funcs": [
+          "name"
+        ],
+        "gt_funcs": [
+          "triangle_properties.get"
+        ],
+        "id": "multiple_0",
+        "elapsed_s": 2.4
+      },
+      {
+        "function_match": false,
+        "arg_match": true,
+        "arg_score": 1.0,
+        "exact_match": false,
+        "predicted_funcs": [
+          "name"
+        ],
+        "gt_funcs": [
+          "math.triangle_area_heron"
+        ],
+        "id": "multiple_1",
+        "elapsed_s": 1.7
+      },
+      {
+        "function_match": false,
+        "arg_match": true,
+        "arg_score": 1.0,
+        "exact_match": false,
+        "predicted_funcs": [
+          "name"
+        ],
+        "gt_funcs": [
+          "country_info.capital"
+        ],
+        "id": "multiple_2",
+        "elapsed_s": 1.0
+      },
+      {
+        "function_match": false,
+        "arg_match": true,
+        "arg_score": 0.667,
+        "exact_match": false,
+        "predicted_funcs": [
+          "name"
+        ],
+        "gt_funcs": [
+          "EuclideanDistance.calculate"
+        ],
+        "id": "multiple_3",
+        "elapsed_s": 1.6
+      },
+      {
+        "function_match": false,
+        "arg_match": true,
+        "arg_score": 0.75,
+        "exact_match": false,
+        "predicted_funcs": [
+          "name"
+        ],
+        "gt_funcs": [
+          "kinematics.calculate_displacement"
+        ],
+        "id": "multiple_4",
+        "elapsed_s": 1.7
+      },
+      {
+        "function_match": false,
+        "arg_match": true,
+        "arg_score": 1.0,
+        "exact_match": false,
+        "predicted_funcs": [
+          "name"
+        ],
+        "gt_funcs": [
+          "weather.get_by_coordinates_date"
+        ],
+        "id": "multiple_5",
+        "elapsed_s": 2.5
+      },
+      {
+        "function_match": false,
+        "arg_match": true,
+        "arg_score": 1.0,
+        "exact_match": false,
+        "predicted_funcs": [
+          "name"
+        ],
+        "gt_funcs": [
+          "capacitance_calculator.calculate"
+        ],
+        "id": "multiple_6",
+        "elapsed_s": 1.9
+      },
+      {
+        "function_match": false,
+        "arg_match": true,
+        "arg_score": 1.0,
+        "exact_match": false,
+        "predicted_funcs": [
+          "name",
+          "name"
+        ],
+        "gt_funcs": [
+          "wildlife_population.assess_growth"
+        ],
+        "id": "multiple_7",
+        "elapsed_s": 3.7
+      },
+      {
+        "function_match": false,
+        "arg_match": true,
+        "arg_score": 0.75,
+        "exact_match": false,
+        "predicted_funcs": [
+          "name"
+        ],
+        "gt_funcs": [
+          "realestate.find_properties"
+        ],
+        "id": "multiple_8",
+        "elapsed_s": 2.8
+      },
+      {
+        "function_match": false,
+        "arg_match": false,
+        "arg_score": 0.0,
+        "exact_match": false,
+        "predicted_funcs": [
+          "name"
+        ],
+        "gt_funcs": [
+          "calculate_average"
+        ],
+        "id": "multiple_9",
+        "elapsed_s": 2.1
+      },
+      {
+        "function_match": false,
+        "arg_match": true,
+        "arg_score": 0.75,
+        "exact_match": false,
+        "predicted_funcs": [
+          "name"
+        ],
+        "gt_funcs": [
+          "database.modify_columns"
+        ],
+        "id": "multiple_10",
+        "elapsed_s": 2.1
+      },
+      {
+        "function_match": false,
+        "arg_match": true,
+        "arg_score": 1.0,
+        "exact_match": false,
+        "predicted_funcs": [
+          "name"
+        ],
+        "gt_funcs": [
+          "math_roots.quadratic"
+        ],
+        "id": "multiple_11",
+        "elapsed_s": 1.6
+      },
+      {
+        "function_match": false,
+        "arg_match": true,
+        "arg_score": 1.0,
+        "exact_match": false,
+        "predicted_funcs": [
+          "name"
+        ],
+        "gt_funcs": [
+          "corporate_finance.calculate_YOY_growth_rate"
+        ],
+        "id": "multiple_12",
+        "elapsed_s": 3.5
+      },
+      {
+        "function_match": false,
+        "arg_match": true,
+        "arg_score": 1.0,
+        "exact_match": false,
+        "predicted_funcs": [
+          "name"
+        ],
+        "gt_funcs": [
+          "corporate_finance.revenue_forecast"
+        ],
+        "id": "multiple_13",
+        "elapsed_s": 1.8
+      },
+      {
+        "function_match": false,
+        "arg_match": true,
+        "arg_score": 0.75,
+        "exact_match": false,
+        "predicted_funcs": [
+          "name"
+        ],
+        "gt_funcs": [
+          "finance.property_depreciation"
+        ],
+        "id": "multiple_14",
+        "elapsed_s": 2.0
+      },
+      {
+        "function_match": false,
+        "arg_match": true,
+        "arg_score": 1.0,
+        "exact_match": false,
+        "predicted_funcs": [
+          "name"
+        ],
+        "gt_funcs": [
+          "solarFarm.potential"
+        ],
+        "id": "multiple_15",
+        "elapsed_s": 2.6
+      },
+      {
+        "function_match": false,
+        "arg_match": true,
+        "arg_score": 1.0,
+        "exact_match": false,
+        "predicted_funcs": [
+          "name"
+        ],
+        "gt_funcs": [
+          "population_genetics.calculate_ne"
+        ],
+        "id": "multiple_16",
+        "elapsed_s": 1.9
+      },
+      {
+        "function_match": false,
+        "arg_match": true,
+        "arg_score": 1.0,
+        "exact_match": false,
+        "predicted_funcs": [
+          "name"
+        ],
+        "gt_funcs": [
+          "currency_conversion.get_rate"
+        ],
+        "id": "multiple_17",
+        "elapsed_s": 2.0
+      },
+      {
+        "function_match": false,
+        "arg_match": true,
+        "arg_score": 1.0,
+        "exact_match": false,
+        "predicted_funcs": [
+          "name"
+        ],
+        "gt_funcs": [
+          "european_history.battle_details"
+        ],
+        "id": "multiple_18",
+        "elapsed_s": 1.2
+      },
+      {
+        "function_match": false,
+        "arg_match": true,
+        "arg_score": 1.0,
+        "exact_match": false,
+        "predicted_funcs": [
+          "name"
+        ],
+        "gt_funcs": [
+          "religion_history.get_schisms"
+        ],
+        "id": "multiple_19",
+        "elapsed_s": 1.5
+      }
+    ],
+    "category": "multiple"
+  },
+  {
+    "label": "ft_multiple",
+    "num_cases": 20,
+    "function_accuracy": 0.0,
+    "argument_accuracy": 0.0,
+    "exact_match": 0.0,
+    "avg_time_s": 6.3,
+    "results": [
+      {
+        "function_match": false,
+        "arg_match": false,
+        "exact_match": false,
+        "id": "multiple_0",
+        "elapsed_s": 7.4
+      },
+      {
+        "function_match": false,
+        "arg_match": false,
+        "exact_match": false,
+        "id": "multiple_1",
+        "elapsed_s": 5.3
+      },
+      {
+        "function_match": false,
+        "arg_match": false,
+        "exact_match": false,
+        "id": "multiple_2",
+        "elapsed_s": 3.0
+      },
+      {
+        "function_match": false,
+        "arg_match": false,
+        "exact_match": false,
+        "id": "multiple_3",
+        "elapsed_s": 4.8
+      },
+      {
+        "function_match": false,
+        "arg_match": false,
+        "exact_match": false,
+        "id": "multiple_4",
+        "elapsed_s": 5.3
+      },
+      {
+        "function_match": false,
+        "arg_match": false,
+        "exact_match": false,
+        "id": "multiple_5",
+        "elapsed_s": 7.4
+      },
+      {
+        "function_match": false,
+        "arg_match": false,
+        "exact_match": false,
+        "id": "multiple_6",
+        "elapsed_s": 5.8
+      },
+      {
+        "function_match": false,
+        "arg_match": false,
+        "exact_match": false,
+        "id": "multiple_7",
+        "elapsed_s": 11.4
+      },
+      {
+        "function_match": false,
+        "arg_match": false,
+        "exact_match": false,
+        "id": "multiple_8",
+        "elapsed_s": 8.2
+      },
+      {
+        "function_match": false,
+        "arg_match": false,
+        "exact_match": false,
+        "id": "multiple_9",
+        "elapsed_s": 6.0
+      },
+      {
+        "function_match": false,
+        "arg_match": false,
+        "exact_match": false,
+        "id": "multiple_10",
+        "elapsed_s": 6.3
+      },
+      {
+        "function_match": false,
+        "arg_match": false,
+        "exact_match": false,
+        "id": "multiple_11",
+        "elapsed_s": 5.0
+      },
+      {
+        "function_match": false,
+        "arg_match": false,
+        "exact_match": false,
+        "id": "multiple_12",
+        "elapsed_s": 10.5
+      },
+      {
+        "function_match": false,
+        "arg_match": false,
+        "exact_match": false,
+        "id": "multiple_13",
+        "elapsed_s": 5.7
+      },
+      {
+        "function_match": false,
+        "arg_match": false,
+        "exact_match": false,
+        "id": "multiple_14",
+        "elapsed_s": 5.9
+      },
+      {
+        "function_match": false,
+        "arg_match": false,
+        "exact_match": false,
+        "id": "multiple_15",
+        "elapsed_s": 7.8
+      },
+      {
+        "function_match": false,
+        "arg_match": false,
+        "exact_match": false,
+        "id": "multiple_16",
+        "elapsed_s": 5.7
+      },
+      {
+        "function_match": false,
+        "arg_match": false,
+        "exact_match": false,
+        "id": "multiple_17",
+        "elapsed_s": 5.9
+      },
+      {
+        "function_match": false,
+        "arg_match": false,
+        "exact_match": false,
+        "id": "multiple_18",
+        "elapsed_s": 3.7
+      },
+      {
+        "function_match": false,
+        "arg_match": false,
+        "exact_match": false,
+        "id": "multiple_19",
+        "elapsed_s": 4.5
+      }
+    ],
+    "category": "multiple"
+  },
+  {
+    "label": "base_parallel",
+    "num_cases": 20,
+    "function_accuracy": 0.0,
+    "argument_accuracy": 0.95,
+    "exact_match": 0.0,
+    "avg_time_s": 3.9,
+    "results": [
+      {
+        "function_match": false,
+        "arg_match": true,
+        "arg_score": 1.0,
+        "exact_match": false,
+        "predicted_funcs": [
+          "name",
+          "name"
+        ],
+        "gt_funcs": [
+          "spotify.play",
+          "spotify.play"
+        ],
+        "id": "parallel_0",
+        "elapsed_s": 2.5
+      },
+      {
+        "function_match": false,
+        "arg_match": true,
+        "arg_score": 1.0,
+        "exact_match": false,
+        "predicted_funcs": [
+          "name",
+          "name"
+        ],
+        "gt_funcs": [
+          "calculate_em_force",
+          "calculate_em_force"
+        ],
+        "id": "parallel_1",
+        "elapsed_s": 3.0
+      },
+      {
+        "function_match": false,
+        "arg_match": true,
+        "arg_score": 1.0,
+        "exact_match": false,
+        "predicted_funcs": [
+          "name",
+          "name"
+        ],
+        "gt_funcs": [
+          "calculate_resistance",
+          "calculate_resistance"
+        ],
+        "id": "parallel_2",
+        "elapsed_s": 3.3
+      },
+      {
+        "function_match": false,
+        "arg_match": true,
+        "arg_score": 1.0,
+        "exact_match": false,
+        "predicted_funcs": [
+          "name",
+          "name",
+          "name"
+        ],
+        "gt_funcs": [
+          "protein_info.get_sequence_and_3D",
+          "protein_info.get_sequence_and_3D",
+          "protein_info.get_sequence_and_3D"
+        ],
+        "id": "parallel_3",
+        "elapsed_s": 4.9
+      },
+      {
+        "function_match": false,
+        "arg_match": true,
+        "arg_score": 1.0,
+        "exact_match": false,
+        "predicted_funcs": [
+          "name",
+          "name"
+        ],
+        "gt_funcs": [
+          "calculate_bmi",
+          "calculate_bmi"
+        ],
+        "id": "parallel_4",
+        "elapsed_s": 2.6
+      },
+      {
+        "function_match": false,
+        "arg_match": true,
+        "arg_score": 1.0,
+        "exact_match": false,
+        "predicted_funcs": [
+          "name",
+          "name"
+        ],
+        "gt_funcs": [
+          "streaming_services.shows_list_and_ratings",
+          "streaming_services.shows_list_and_ratings"
+        ],
+        "id": "parallel_5",
+        "elapsed_s": 3.8
+      },
+      {
+        "function_match": false,
+        "arg_match": true,
+        "arg_score": 1.0,
+        "exact_match": false,
+        "predicted_funcs": [
+          "name",
+          "name",
+          "name"
+        ],
+        "gt_funcs": [
+          "calculate_sales_tax",
+          "calculate_sales_tax",
+          "calculate_sales_tax"
+        ],
+        "id": "parallel_6",
+        "elapsed_s": 5.0
+      },
+      {
+        "function_match": false,
+        "arg_match": true,
+        "arg_score": 1.0,
+        "exact_match": false,
+        "predicted_funcs": [
+          "name",
+          "name",
+          "name"
+        ],
+        "gt_funcs": [
+          "math.factorial",
+          "math.factorial",
+          "math.factorial"
+        ],
+        "id": "parallel_7",
+        "elapsed_s": 2.8
+      },
+      {
+        "function_match": false,
+        "arg_match": true,
+        "arg_score": 1.0,
+        "exact_match": false,
+        "predicted_funcs": [
+          "name",
+          "name",
+          "name",
+          "name"
+        ],
+        "gt_funcs": [
+          "database_us_census.get_population",
+          "database_us_census.get_population",
+          "database_us_census.get_population",
+          "database_us_census.get_population"
+        ],
+        "id": "parallel_8",
+        "elapsed_s": 6.8
+      },
+      {
+        "function_match": false,
+        "arg_match": false,
+        "arg_score": 0.333,
+        "exact_match": false,
+        "predicted_funcs": [
+          "name"
+        ],
+        "gt_funcs": [
+          "find_movie_showing",
+          "find_movie_showing"
+        ],
+        "id": "parallel_9",
+        "elapsed_s": 2.4
+      },
+      {
+        "function_match": false,
+        "arg_match": true,
+        "arg_score": 1.0,
+        "exact_match": false,
+        "predicted_funcs": [
+          "name",
+          "name"
+        ],
+        "gt_funcs": [
+          "math.pythagoras",
+          "math.pythagoras"
+        ],
+        "id": "parallel_10",
+        "elapsed_s": 2.4
+      },
+      {
+        "function_match": false,
+        "arg_match": true,
+        "arg_score": 1.0,
+        "exact_match": false,
+        "predicted_funcs": [
+          "name",
+          "name"
+        ],
+        "gt_funcs": [
+          "ml.predict_house_price",
+          "ml.predict_house_price"
+        ],
+        "id": "parallel_11",
+        "elapsed_s": 2.7
+      },
+      {
+        "function_match": false,
+        "arg_match": true,
+        "arg_score": 1.0,
+        "exact_match": false,
+        "predicted_funcs": [
+          "name",
+          "name"
+        ],
+        "gt_funcs": [
+          "model.DecisionTreeClassifier",
+          "model.DecisionTreeClassifier"
+        ],
+        "id": "parallel_12",
+        "elapsed_s": 3.3
+      },
+      {
+        "function_match": false,
+        "arg_match": true,
+        "arg_score": 1.0,
+        "exact_match": false,
+        "predicted_funcs": [
+          "name",
+          "name"
+        ],
+        "gt_funcs": [
+          "confidence_interval.calculate",
+          "confidence_interval.calculate"
+        ],
+        "id": "parallel_13",
+        "elapsed_s": 4.3
+      },
+      {
+        "function_match": false,
+        "arg_match": true,
+        "arg_score": 1.0,
+        "exact_match": false,
+        "predicted_funcs": [
+          "name",
+          "name",
+          "name"
+        ],
+        "gt_funcs": [
+          "calculate_present_value",
+          "calculate_present_value",
+          "calculate_present_value"
+        ],
+        "id": "parallel_14",
+        "elapsed_s": 5.5
+      },
+      {
+        "function_match": false,
+        "arg_match": true,
+        "arg_score": 1.0,
+        "exact_match": false,
+        "predicted_funcs": [
+          "name",
+          "name"
+        ],
+        "gt_funcs": [
+          "calculate_capital_gains_tax",
+          "calculate_capital_gains_tax"
+        ],
+        "id": "parallel_15",
+        "elapsed_s": 4.1
+      },
+      {
+        "function_match": false,
+        "arg_match": true,
+        "arg_score": 1.0,
+        "exact_match": false,
+        "predicted_funcs": [
+          "name",
+          "name"
+        ],
+        "gt_funcs": [
+          "calculate_return_on_investment",
+          "calculate_return_on_investment"
+        ],
+        "id": "parallel_16",
+        "elapsed_s": 3.2
+      },
+      {
+        "function_match": false,
+        "arg_match": true,
+        "arg_score": 1.0,
+        "exact_match": false,
+        "predicted_funcs": [
+          "name",
+          "name",
+          "name"
+        ],
+        "gt_funcs": [
+          "get_stock_data",
+          "get_stock_data",
+          "get_stock_data"
+        ],
+        "id": "parallel_17",
+        "elapsed_s": 4.3
+      },
+      {
+        "function_match": false,
+        "arg_match": true,
+        "arg_score": 1.0,
+        "exact_match": false,
+        "predicted_funcs": [
+          "name",
+          "name",
+          "name"
+        ],
+        "gt_funcs": [
+          "financials.calculate_future_value",
+          "financials.calculate_future_value",
+          "financials.calculate_future_value"
+        ],
+        "id": "parallel_18",
+        "elapsed_s": 5.9
+      },
+      {
+        "function_match": false,
+        "arg_match": true,
+        "arg_score": 0.667,
+        "exact_match": false,
+        "predicted_funcs": [
+          "name",
+          "name",
+          "name"
+        ],
+        "gt_funcs": [
+          "calculate_mortgage_payment",
+          "calculate_mortgage_payment",
+          "calculate_mortgage_payment"
+        ],
+        "id": "parallel_19",
+        "elapsed_s": 5.6
+      }
+    ],
+    "category": "parallel"
+  },
+  {
+    "label": "ft_parallel",
+    "num_cases": 20,
+    "function_accuracy": 0.0,
+    "argument_accuracy": 0.0,
+    "exact_match": 0.0,
+    "avg_time_s": 11.7,
+    "results": [
+      {
+        "function_match": false,
+        "arg_match": false,
+        "exact_match": false,
+        "id": "parallel_0",
+        "elapsed_s": 7.6
+      },
+      {
+        "function_match": false,
+        "arg_match": false,
+        "exact_match": false,
+        "id": "parallel_1",
+        "elapsed_s": 8.9
+      },
+      {
+        "function_match": false,
+        "arg_match": false,
+        "exact_match": false,
+        "id": "parallel_2",
+        "elapsed_s": 10.1
+      },
+      {
+        "function_match": false,
+        "arg_match": false,
+        "exact_match": false,
+        "id": "parallel_3",
+        "elapsed_s": 19.6
+      },
+      {
+        "function_match": false,
+        "arg_match": false,
+        "exact_match": false,
+        "id": "parallel_4",
+        "elapsed_s": 7.3
+      },
+      {
+        "function_match": false,
+        "arg_match": false,
+        "exact_match": false,
+        "id": "parallel_5",
+        "elapsed_s": 11.7
+      },
+      {
+        "function_match": false,
+        "arg_match": false,
+        "exact_match": false,
+        "id": "parallel_6",
+        "elapsed_s": 15.0
+      },
+      {
+        "function_match": false,
+        "arg_match": false,
+        "exact_match": false,
+        "id": "parallel_7",
+        "elapsed_s": 8.2
+      },
+      {
+        "function_match": false,
+        "arg_match": false,
+        "exact_match": false,
+        "id": "parallel_8",
+        "elapsed_s": 16.1
+      },
+      {
+        "function_match": false,
+        "arg_match": false,
+        "exact_match": false,
+        "id": "parallel_9",
+        "elapsed_s": 6.8
+      },
+      {
+        "function_match": false,
+        "arg_match": false,
+        "exact_match": false,
+        "id": "parallel_10",
+        "elapsed_s": 7.2
+      },
+      {
+        "function_match": false,
+        "arg_match": false,
+        "exact_match": false,
+        "id": "parallel_11",
+        "elapsed_s": 8.3
+      },
+      {
+        "function_match": false,
+        "arg_match": false,
+        "exact_match": false,
+        "id": "parallel_12",
+        "elapsed_s": 9.8
+      },
+      {
+        "function_match": false,
+        "arg_match": false,
+        "exact_match": false,
+        "id": "parallel_13",
+        "elapsed_s": 12.7
+      },
+      {
+        "function_match": false,
+        "arg_match": false,
+        "exact_match": false,
+        "id": "parallel_14",
+        "elapsed_s": 16.2
+      },
+      {
+        "function_match": false,
+        "arg_match": false,
+        "exact_match": false,
+        "id": "parallel_15",
+        "elapsed_s": 12.3
+      },
+      {
+        "function_match": false,
+        "arg_match": false,
+        "exact_match": false,
+        "id": "parallel_16",
+        "elapsed_s": 9.7
+      },
+      {
+        "function_match": false,
+        "arg_match": false,
+        "exact_match": false,
+        "id": "parallel_17",
+        "elapsed_s": 12.6
+      },
+      {
+        "function_match": false,
+        "arg_match": false,
+        "exact_match": false,
+        "id": "parallel_18",
+        "elapsed_s": 17.4
+      },
+      {
+        "function_match": false,
+        "arg_match": false,
+        "exact_match": false,
+        "id": "parallel_19",
+        "elapsed_s": 16.5
+      }
+    ],
+    "category": "parallel"
+  }
+]

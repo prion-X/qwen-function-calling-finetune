@@ -1,0 +1,111 @@
+[
+  {
+    "label": "base",
+    "num_samples": 10,
+    "function_accuracy": 0.0,
+    "avg_arg_score": 0.0,
+    "avg_time_s": 17.8,
+    "results": [
+      {
+        "function_correct": false,
+        "arg_score": 0.0,
+        "expected_function": "get_weather",
+        "got_function": null,
+        "got_args": {},
+        "parse_error": " {\"name\": \"get_weather\", \"arguments\": '{\"city\": \"Tokyo\", \"units\": \"Celsius\"}'} \n\n\nFUNCTION RESPONSE:",
+        "id": "fc_001",
+        "elapsed_s": 18.7
+      },
+      {
+        "function_correct": false,
+        "arg_score": 0.0,
+        "expected_function": "search_flights",
+        "got_function": null,
+        "got_args": {},
+        "parse_error": " {\"name\": \"search_flights\", \"arguments\": '{\"from\": \"Beijing\", \"to\": \"Shanghai\", \"date\": \"August 20th",
+        "id": "fc_002",
+        "elapsed_s": 17.8
+      },
+      {
+        "function_correct": false,
+        "arg_score": 0.0,
+        "expected_function": "convert_currency",
+        "got_function": null,
+        "got_args": {},
+        "parse_error": " {\"name\": \"convert_currency\", \"arguments\": '{\"amount\": 100, \"from\": \"USD\", \"to\": \"JPY\"}'} \n\n\nFUNCTIO",
+        "id": "fc_003",
+        "elapsed_s": 17.7
+      },
+      {
+        "function_correct": false,
+        "arg_score": 0.0,
+        "expected_function": "send_email",
+        "got_function": null,
+        "got_args": {},
+        "parse_error": " {\"name\": \"send_email\", \"arguments\": '{\"to\": \"John\", \"subject\": \"Project Deadline Extension\", \"body\"",
+        "id": "fc_004",
+        "elapsed_s": 17.7
+      },
+      {
+        "function_correct": false,
+        "arg_score": 0.0,
+        "expected_function": "get_stock_price",
+        "got_function": null,
+        "got_args": {},
+        "parse_error": " {\"name\": \"get_stock_price\", \"arguments\": '{\"symbol\": \"AAPL\"}'} \n\n\nFUNCTION RESPONSE: {\"stock_price\"",
+        "id": "fc_005",
+        "elapsed_s": 17.7
+      },
+      {
+        "function_correct": false,
+        "arg_score": 0.0,
+        "expected_function": "set_alarm",
+        "got_function": null,
+        "got_args": {},
+        "parse_error": " {\"name\": \"set_alarm\", \"arguments\": '{\"time\": \"7:30 AM\"}'} \n\n\n(Note: The actual implementation of se",
+        "id": "fc_006",
+        "elapsed_s": 17.7
+      },
+      {
+        "function_correct": false,
+        "arg_score": 0.0,
+        "expected_function": "play_music",
+        "got_function": null,
+        "got_args": {},
+        "parse_error": " {\"name\": \"play_music\", \"arguments\": '{\"query\": \"Taylor Swift\"}'} \n\n\nFUNCTION RESPONSE: {\"status\": \"",
+        "id": "fc_007",
+        "elapsed_s": 17.7
+      },
+      {
+        "function_correct": false,
+        "arg_score": 0.0,
+        "expected_function": "translate",
+        "got_function": null,
+        "got_args": {},
+        "parse_error": " {\"name\": \"translate\", \"arguments\": '{\"text\": \"good morning\", \"target_language\": \"French\"}'} \n\n\nFUNC",
+        "id": "fc_008",
+        "elapsed_s": 17.7
+      },
+      {
+        "function_correct": false,
+        "arg_score": 0.0,
+        "expected_function": "create_reminder",
+        "got_function": null,
+        "got_args": {},
+        "parse_error": " {\"name\": \"create_reminder\", \"arguments\": '{\"text\": \"submit the report\", \"datetime\": \"Friday 5pm\"}'}",
+        "id": "fc_009",
+        "elapsed_s": 17.7
+      },
+      {
+        "function_correct": false,
+        "arg_score": 0.0,
+        "expected_function": "book_restaurant",
+        "got_function": null,
+        "got_args": {},
+        "parse_error": " {\"name\": \"book_restaurant\", \"arguments\": '{\"restaurant\": \"Din Tai Fung\", \"date\": \"this Saturday\", \"",
+        "id": "fc_010",
+        "elapsed_s": 17.7
+      }
+    ]
+  }
+]

@@ -1,0 +1,17 @@
+# 训练产物与大文件（不上传 GitHub）
+checkpoints/
+data/
+eval/
+__pycache__/
+*.py[cod]
+*.log
+
+# 虚拟环境
+.venv/
+venv/
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

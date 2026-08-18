@@ -1,0 +1,753 @@
+[
+  {
+    "label": "base_multiple",
+    "num_cases": 10,
+    "function_accuracy": 0.9,
+    "argument_score": 0.966,
+    "results": [
+      {
+        "id": "multiple_0",
+        "elapsed_s": 4.5,
+        "predicted": [
+          {
+            "name": "triangle_properties.get",
+            "arguments": {
+              "side1": 5,
+              "side2": 4,
+              "side3": 3,
+              "get_area": true,
+              "get_perimeter": true,
+              "get_angles": true
+            }
+          }
+        ],
+        "ground_truth": [
+          {
+            "name": "triangle_properties.get",
+            "arguments": {
+              "side1": 5,
+              "side2": 4,
+              "side3": 3,
+              "get_area": "",
+              "get_perimeter": "",
+              "get_angles": ""
+            }
+          }
+        ],
+        "func_correct": true,
+        "arg_score": 1.0,
+        "predicted_funcs": [
+          "triangle_properties.get"
+        ],
+        "expected_funcs": [
+          "triangle_properties.get"
+        ]
+      },
+      {
+        "id": "multiple_1",
+        "elapsed_s": 2.8,
+        "predicted": [
+          {
+            "name": "math.triangle_area_heron",
+            "arguments": {
+              "side1": 3,
+              "side2": 4,
+              "side3": 5
+            }
+          }
+        ],
+        "ground_truth": [
+          {
+            "name": "math.triangle_area_heron",
+            "arguments": {
+              "side1": 3,
+              "side2": 4,
+              "side3": 5
+            }
+          }
+        ],
+        "func_correct": true,
+        "arg_score": 1.0,
+        "predicted_funcs": [
+          "math.triangle_area_heron"
+        ],
+        "expected_funcs": [
+          "math.triangle_area_heron"
+        ]
+      },
+      {
+        "id": "multiple_2",
+        "elapsed_s": 1.7,
+        "predicted": [
+          {
+            "name": "country_info.capital",
+            "arguments": {
+              "country": "Brazil"
+            }
+          }
+        ],
+        "ground_truth": [
+          {
+            "name": "country_info.capital",
+            "arguments": {
+              "country": "Brazil"
+            }
+          }
+        ],
+        "func_correct": true,
+        "arg_score": 1.0,
+        "predicted_funcs": [
+          "country_info.capital"
+        ],
+        "expected_funcs": [
+          "country_info.capital"
+        ]
+      },
+      {
+        "id": "multiple_3",
+        "elapsed_s": 2.7,
+        "predicted": [
+          {
+            "name": "EuclideanDistance.calculate",
+            "arguments": {
+              "pointA": [
+                3,
+                4
+              ],
+              "pointB": [
+                1,
+                2
+              ]
+            }
+          }
+        ],
+        "ground_truth": [
+          {
+            "name": "EuclideanDistance.calculate",
+            "arguments": {
+              "pointA": [
+                3,
+                4
+              ],
+              "pointB": [
+                1,
+                2
+              ],
+              "rounding": ""
+            }
+          }
+        ],
+        "func_correct": true,
+        "arg_score": 0.8,
+        "predicted_funcs": [
+          "EuclideanDistance.calculate"
+        ],
+        "expected_funcs": [
+          "EuclideanDistance.calculate"
+        ]
+      },
+      {
+        "id": "multiple_4",
+        "elapsed_s": 2.8,
+        "predicted": [
+          {
+            "name": "kinematics.calculate_displacement",
+            "arguments": {
+              "initial_speed": 20,
+              "acceleration": 10,
+              "time": 5
+            }
+          }
+        ],
+        "ground_truth": [
+          {
+            "name": "kinematics.calculate_displacement",
+            "arguments": {
+              "initial_speed": 20,
+              "acceleration": 10,
+              "time": 5,
+              "rounding": ""
+            }
+          }
+        ],
+        "func_correct": true,
+        "arg_score": 0.857,
+        "predicted_funcs": [
+          "kinematics.calculate_displacement"
+        ],
+        "expected_funcs": [
+          "kinematics.calculate_displacement"
+        ]
+      },
+      {
+        "id": "multiple_5",
+        "elapsed_s": 3.9,
+        "predicted": [
+          {
+            "name": "weather.get_by_coordinates_date",
+            "arguments": {
+              "coordinates": [
+                46.603354,
+                1.888334
+              ],
+              "date": "2019-12-13"
+            }
+          }
+        ],
+        "ground_truth": [
+          {
+            "name": "weather.get_by_coordinates_date",
+            "arguments": {
+              "coordinates": [
+                46.603354,
+                1.888334
+              ],
+              "date": "2019-12-13"
+            }
+          }
+        ],
+        "func_correct": true,
+        "arg_score": 1.0,
+        "predicted_funcs": [
+          "weather.get_by_coordinates_date"
+        ],
+        "expected_funcs": [
+          "weather.get_by_coordinates_date"
+        ]
+      },
+      {
+        "id": "multiple_6",
+        "elapsed_s": 3.1,
+        "predicted": [
+          {
+            "name": "capacitance_calculator.calculate",
+            "arguments": {
+              "A": 10,
+              "d": 0.01,
+              "K": 1.0
+            }
+          }
+        ],
+        "ground_truth": [
+          {
+            "name": "capacitance_calculator.calculate",
+            "arguments": {
+              "A": 10,
+              "d": 0.01,
+              "K": 1.0
+            }
+          }
+        ],
+        "func_correct": true,
+        "arg_score": 1.0,
+        "predicted_funcs": [
+          "capacitance_calculator.calculate"
+        ],
+        "expected_funcs": [
+          "capacitance_calculator.calculate"
+        ]
+      },
+      {
+        "id": "multiple_7",
+        "elapsed_s": 6.0,
+        "predicted": [
+          {
+            "name": "wildlife_population.assess_growth",
+            "arguments": {
+              "species": "deer",
+              "location": "Washington state",
+              "duration": 10
+            }
+          },
+          {
+            "name": "ecological_impact.analyze",
+            "arguments": {
+              "species": "deer",
+              "ecosystem": "woodland",
+              "location": "Washington state",
+              "timeframe": 10
+            }
+          }
+        ],
+        "ground_truth": [
+          {
+            "name": "wildlife_population.assess_growth",
+            "arguments": {
+              "species": "deer",
+              "location": "Washington state",
+              "duration": 10
+            }
+          }
+        ],
+        "func_correct": false,
+        "arg_score": 1.0,
+        "predicted_funcs": [
+          "wildlife_population.assess_growth",
+          "ecological_impact.analyze"
+        ],
+        "expected_funcs": [
+          "wildlife_population.assess_growth"
+        ]
+      },
+      {
+        "id": "multiple_8",
+        "elapsed_s": 4.7,
+        "predicted": [
+          {
+            "name": "realestate.find_properties",
+            "arguments": {
+              "location": "San Diego, CA",
+              "propertyType": "villa",
+              "bedrooms": 3,
+              "budget": {
+                "min": 300000.0,
+                "max": 400000.0
+              }
+            }
+          }
+        ],
+        "ground_truth": [
+          {
+            "name": "realestate.find_properties",
+            "arguments": {
+              "location": "SD",
+              "propertyType": "villa",
+              "bedrooms": 3,
+              "budget": {
+                "min": [
+                  300000
+                ],
+                "max": [
+                  400000
+                ]
+              }
+            }
+          }
+        ],
+        "func_correct": true,
+        "arg_score": 1.0,
+        "predicted_funcs": [
+          "realestate.find_properties"
+        ],
+        "expected_funcs": [
+          "realestate.find_properties"
+        ]
+      },
+      {
+        "id": "multiple_9",
+        "elapsed_s": 3.3,
+        "predicted": [
+          {
+            "name": "calculate_average",
+            "arguments": {
+              "gradeDict": {
+                "math": 90,
+                "science": 75,
+                "history": 82,
+                "music": 89
+              }
+            }
+          }
+        ],
+        "ground_truth": [
+          {
+            "name": "calculate_average",
+            "arguments": {
+              "gradeDict": {
+                "math": [
+                  90
+                ],
+                "science": [
+                  75
+                ],
+                "history": [
+                  82
+                ],
+                "music": [
+                  89
+                ]
+              }
+            }
+          }
+        ],
+        "func_correct": true,
+        "arg_score": 1.0,
+        "predicted_funcs": [
+          "calculate_average"
+        ],
+        "expected_funcs": [
+          "calculate_average"
+        ]
+      }
+    ]
+  },
+  {
+    "label": "ft_multiple",
+    "num_cases": 10,
+    "function_accuracy": 1.0,
+    "argument_score": 0.932,
+    "results": [
+      {
+        "id": "multiple_0",
+        "elapsed_s": 4.9,
+        "predicted": [
+          {
+            "name": "triangle_properties.get",
+            "arguments": {
+              "side1": 5,
+              "side2": 4,
+              "side3": 3
+            }
+          }
+        ],
+        "ground_truth": [
+          {
+            "name": "triangle_properties.get",
+            "arguments": {
+              "side1": 5,
+              "side2": 4,
+              "side3": 3,
+              "get_area": "",
+              "get_perimeter": "",
+              "get_angles": ""
+            }
+          }
+        ],
+        "func_correct": true,
+        "arg_score": 0.667,
+        "predicted_funcs": [
+          "triangle_properties.get"
+        ],
+        "expected_funcs": [
+          "triangle_properties.get"
+        ]
+      },
+      {
+        "id": "multiple_1",
+        "elapsed_s": 5.2,
+        "predicted": [
+          {
+            "name": "math.triangle_area_heron",
+            "arguments": {
+              "side1": 3,
+              "side2": 4,
+              "side3": 5
+            }
+          }
+        ],
+        "ground_truth": [
+          {
+            "name": "math.triangle_area_heron",
+            "arguments": {
+              "side1": 3,
+              "side2": 4,
+              "side3": 5
+            }
+          }
+        ],
+        "func_correct": true,
+        "arg_score": 1.0,
+        "predicted_funcs": [
+          "math.triangle_area_heron"
+        ],
+        "expected_funcs": [
+          "math.triangle_area_heron"
+        ]
+      },
+      {
+        "id": "multiple_2",
+        "elapsed_s": 3.6,
+        "predicted": [
+          {
+            "name": "country_info.capital",
+            "arguments": {
+              "country": "Brazil"
+            }
+          }
+        ],
+        "ground_truth": [
+          {
+            "name": "country_info.capital",
+            "arguments": {
+              "country": "Brazil"
+            }
+          }
+        ],
+        "func_correct": true,
+        "arg_score": 1.0,
+        "predicted_funcs": [
+          "country_info.capital"
+        ],
+        "expected_funcs": [
+          "country_info.capital"
+        ]
+      },
+      {
+        "id": "multiple_3",
+        "elapsed_s": 5.4,
+        "predicted": [
+          {
+            "name": "EuclideanDistance.calculate",
+            "arguments": {
+              "pointA": [
+                3,
+                4
+              ],
+              "pointB": [
+                1,
+                2
+              ]
+            }
+          }
+        ],
+        "ground_truth": [
+          {
+            "name": "EuclideanDistance.calculate",
+            "arguments": {
+              "pointA": [
+                3,
+                4
+              ],
+              "pointB": [
+                1,
+                2
+              ],
+              "rounding": ""
+            }
+          }
+        ],
+        "func_correct": true,
+        "arg_score": 0.8,
+        "predicted_funcs": [
+          "EuclideanDistance.calculate"
+        ],
+        "expected_funcs": [
+          "EuclideanDistance.calculate"
+        ]
+      },
+      {
+        "id": "multiple_4",
+        "elapsed_s": 5.3,
+        "predicted": [
+          {
+            "name": "kinematics.calculate_displacement",
+            "arguments": {
+              "initial_speed": 20,
+              "acceleration": 10,
+              "time": 5
+            }
+          }
+        ],
+        "ground_truth": [
+          {
+            "name": "kinematics.calculate_displacement",
+            "arguments": {
+              "initial_speed": 20,
+              "acceleration": 10,
+              "time": 5,
+              "rounding": ""
+            }
+          }
+        ],
+        "func_correct": true,
+        "arg_score": 0.857,
+        "predicted_funcs": [
+          "kinematics.calculate_displacement"
+        ],
+        "expected_funcs": [
+          "kinematics.calculate_displacement"
+        ]
+      },
+      {
+        "id": "multiple_5",
+        "elapsed_s": 7.9,
+        "predicted": [
+          {
+            "name": "weather.get_by_coordinates_date",
+            "arguments": {
+              "coordinates": [
+                46.603354,
+                1.888334
+              ],
+              "date": "2019-12-13"
+            }
+          }
+        ],
+        "ground_truth": [
+          {
+            "name": "weather.get_by_coordinates_date",
+            "arguments": {
+              "coordinates": [
+                46.603354,
+                1.888334
+              ],
+              "date": "2019-12-13"
+            }
+          }
+        ],
+        "func_correct": true,
+        "arg_score": 1.0,
+        "predicted_funcs": [
+          "weather.get_by_coordinates_date"
+        ],
+        "expected_funcs": [
+          "weather.get_by_coordinates_date"
+        ]
+      },
+      {
+        "id": "multiple_6",
+        "elapsed_s": 5.8,
+        "predicted": [
+          {
+            "name": "capacitance_calculator.calculate",
+            "arguments": {
+              "A": 10,
+              "d": 0.01,
+              "K": 1.0
+            }
+          }
+        ],
+        "ground_truth": [
+          {
+            "name": "capacitance_calculator.calculate",
+            "arguments": {
+              "A": 10,
+              "d": 0.01,
+              "K": 1.0
+            }
+          }
+        ],
+        "func_correct": true,
+        "arg_score": 1.0,
+        "predicted_funcs": [
+          "capacitance_calculator.calculate"
+        ],
+        "expected_funcs": [
+          "capacitance_calculator.calculate"
+        ]
+      },
+      {
+        "id": "multiple_7",
+        "elapsed_s": 5.2,
+        "predicted": [
+          {
+            "name": "wildlife_population.assess_growth",
+            "arguments": {
+              "species": "deer",
+              "location": "Washington state",
+              "duration": 10
+            }
+          }
+        ],
+        "ground_truth": [
+          {
+            "name": "wildlife_population.assess_growth",
+            "arguments": {
+              "species": "deer",
+              "location": "Washington state",
+              "duration": 10
+            }
+          }
+        ],
+        "func_correct": true,
+        "arg_score": 1.0,
+        "predicted_funcs": [
+          "wildlife_population.assess_growth"
+        ],
+        "expected_funcs": [
+          "wildlife_population.assess_growth"
+        ]
+      },
+      {
+        "id": "multiple_8",
+        "elapsed_s": 8.8,
+        "predicted": [
+          {
+            "name": "realestate.find_properties",
+            "arguments": {
+              "location": "San Diego",
+              "propertyType": "villa",
+              "bedrooms": 3,
+              "budget": {
+                "min": 300000,
+                "max": 400000
+              }
+            }
+          }
+        ],
+        "ground_truth": [
+          {
+            "name": "realestate.find_properties",
+            "arguments": {
+              "location": "SD",
+              "propertyType": "villa",
+              "bedrooms": 3,
+              "budget": {
+                "min": [
+                  300000
+                ],
+                "max": [
+                  400000
+                ]
+              }
+            }
+          }
+        ],
+        "func_correct": true,
+        "arg_score": 1.0,
+        "predicted_funcs": [
+          "realestate.find_properties"
+        ],
+        "expected_funcs": [
+          "realestate.find_properties"
+        ]
+      },
+      {
+        "id": "multiple_9",
+        "elapsed_s": 6.6,
+        "predicted": [
+          {
+            "name": "calculate_average",
+            "arguments": {
+              "gradeDict": {
+                "math": 90,
+                "science": 75,
+                "history": 82,
+                "music": 89
+              }
+            }
+          }
+        ],
+        "ground_truth": [
+          {
+            "name": "calculate_average",
+            "arguments": {
+              "gradeDict": {
+                "math": [
+                  90
+                ],
+                "science": [
+                  75
+                ],
+                "history": [
+                  82
+                ],
+                "music": [
+                  89
+                ]
+              }
+            }
+          }
+        ],
+        "func_correct": true,
+        "arg_score": 1.0,
+        "predicted_funcs": [
+          "calculate_average"
+        ],
+        "expected_funcs": [
+          "calculate_average"
+        ]
+      }
+    ]
+  }
+]

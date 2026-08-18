@@ -1,0 +1,1636 @@
+{
+  "timestamp": "2026-08-13T17:12:18",
+  "summaries": [
+    {
+      "label": "base_simple",
+      "num_cases": 10,
+      "json_valid_rate": 1.0,
+      "ast_acc": 0.6,
+      "name_acc": 0.7,
+      "param_key_acc": 0.7,
+      "param_value_acc": 0.6,
+      "extra_call_rate": 0.3,
+      "irrelevance_acc": 0.0,
+      "num_negative": 0,
+      "avg_time_s": 2.8,
+      "results": [
+        {
+          "id": "simple_python_0",
+          "elapsed_s": 3.1,
+          "predicted_calls": [
+            "calculate_triangle_area"
+          ],
+          "expected_calls": [
+            "calculate_triangle_area"
+          ],
+          "ast_pass": false,
+          "name_ok": false,
+          "key_ok": false,
+          "value_ok": false,
+          "extra_calls": true,
+          "missing_calls": true,
+          "json_valid": true,
+          "is_negative": false
+        },
+        {
+          "id": "simple_python_1",
+          "elapsed_s": 2.0,
+          "predicted_calls": [
+            "math.factorial"
+          ],
+          "expected_calls": [
+            "math.factorial"
+          ],
+          "ast_pass": true,
+          "name_ok": true,
+          "key_ok": true,
+          "value_ok": true,
+          "extra_calls": false,
+          "missing_calls": false,
+          "json_valid": true,
+          "is_negative": false
+        },
+        {
+          "id": "simple_python_2",
+          "elapsed_s": 2.5,
+          "predicted_calls": [
+            "math.hypot"
+          ],
+          "expected_calls": [
+            "math.hypot"
+          ],
+          "ast_pass": false,
+          "name_ok": false,
+          "key_ok": false,
+          "value_ok": false,
+          "extra_calls": true,
+          "missing_calls": true,
+          "json_valid": true,
+          "is_negative": false
+        },
+        {
+          "id": "simple_python_3",
+          "elapsed_s": 3.1,
+          "predicted_calls": [
+            "algebra.quadratic_roots"
+          ],
+          "expected_calls": [
+            "algebra.quadratic_roots"
+          ],
+          "ast_pass": true,
+          "name_ok": true,
+          "key_ok": true,
+          "value_ok": true,
+          "extra_calls": false,
+          "missing_calls": false,
+          "json_valid": true,
+          "is_negative": false
+        },
+        {
+          "id": "simple_python_4",
+          "elapsed_s": 3.0,
+          "predicted_calls": [
+            "solve_quadratic_equation"
+          ],
+          "expected_calls": [
+            "solve_quadratic_equation"
+          ],
+          "ast_pass": true,
+          "name_ok": true,
+          "key_ok": true,
+          "value_ok": true,
+          "extra_calls": false,
+          "missing_calls": false,
+          "json_valid": true,
+          "is_negative": false
+        },
+        {
+          "id": "simple_python_5",
+          "elapsed_s": 3.5,
+          "predicted_calls": [
+            "solve_quadratic"
+          ],
+          "expected_calls": [
+            "solve_quadratic"
+          ],
+          "ast_pass": false,
+          "name_ok": true,
+          "key_ok": true,
+          "value_ok": false,
+          "extra_calls": false,
+          "missing_calls": false,
+          "json_valid": true,
+          "is_negative": false
+        },
+        {
+          "id": "simple_python_6",
+          "elapsed_s": 2.8,
+          "predicted_calls": [
+            "solve_quadratic"
+          ],
+          "expected_calls": [
+            "solve_quadratic"
+          ],
+          "ast_pass": true,
+          "name_ok": true,
+          "key_ok": true,
+          "value_ok": true,
+          "extra_calls": false,
+          "missing_calls": false,
+          "json_valid": true,
+          "is_negative": false
+        },
+        {
+          "id": "simple_python_7",
+          "elapsed_s": 2.6,
+          "predicted_calls": [
+            "calculate_circumference"
+          ],
+          "expected_calls": [
+            "calculate_circumference"
+          ],
+          "ast_pass": true,
+          "name_ok": true,
+          "key_ok": true,
+          "value_ok": true,
+          "extra_calls": false,
+          "missing_calls": false,
+          "json_valid": true,
+          "is_negative": false
+        },
+        {
+          "id": "simple_python_8",
+          "elapsed_s": 3.2,
+          "predicted_calls": [
+            "geometry.area_circle"
+          ],
+          "expected_calls": [
+            "geometry.area_circle"
+          ],
+          "ast_pass": true,
+          "name_ok": true,
+          "key_ok": true,
+          "value_ok": true,
+          "extra_calls": false,
+          "missing_calls": false,
+          "json_valid": true,
+          "is_negative": false
+        },
+        {
+          "id": "simple_python_9",
+          "elapsed_s": 2.0,
+          "predicted_calls": [
+            "geometry.calculate_area_circle"
+          ],
+          "expected_calls": [
+            "geometry.calculate_area_circle"
+          ],
+          "ast_pass": false,
+          "name_ok": false,
+          "key_ok": false,
+          "value_ok": false,
+          "extra_calls": true,
+          "missing_calls": true,
+          "json_valid": true,
+          "is_negative": false
+        }
+      ]
+    },
+    {
+      "label": "base_multiple",
+      "num_cases": 10,
+      "json_valid_rate": 1.0,
+      "ast_acc": 0.5,
+      "name_acc": 0.8,
+      "param_key_acc": 0.7,
+      "param_value_acc": 0.5,
+      "extra_call_rate": 0.3,
+      "irrelevance_acc": 0.0,
+      "num_negative": 0,
+      "avg_time_s": 4.4,
+      "results": [
+        {
+          "id": "multiple_0",
+          "elapsed_s": 3.2,
+          "predicted_calls": [
+            "triangle_properties.get"
+          ],
+          "expected_calls": [
+            "triangle_properties.get"
+          ],
+          "ast_pass": false,
+          "name_ok": false,
+          "key_ok": false,
+          "value_ok": false,
+          "extra_calls": true,
+          "missing_calls": true,
+          "json_valid": true,
+          "is_negative": false
+        },
+        {
+          "id": "multiple_1",
+          "elapsed_s": 3.3,
+          "predicted_calls": [
+            "math.triangle_area_heron"
+          ],
+          "expected_calls": [
+            "math.triangle_area_heron"
+          ],
+          "ast_pass": true,
+          "name_ok": true,
+          "key_ok": true,
+          "value_ok": true,
+          "extra_calls": false,
+          "missing_calls": false,
+          "json_valid": true,
+          "is_negative": false
+        },
+        {
+          "id": "multiple_2",
+          "elapsed_s": 2.1,
+          "predicted_calls": [
+            "country_info.capital"
+          ],
+          "expected_calls": [
+            "country_info.capital"
+          ],
+          "ast_pass": true,
+          "name_ok": true,
+          "key_ok": true,
+          "value_ok": true,
+          "extra_calls": false,
+          "missing_calls": false,
+          "json_valid": true,
+          "is_negative": false
+        },
+        {
+          "id": "multiple_3",
+          "elapsed_s": 3.6,
+          "predicted_calls": [
+            "EuclideanDistance.calculate"
+          ],
+          "expected_calls": [
+            "EuclideanDistance.calculate"
+          ],
+          "ast_pass": true,
+          "name_ok": true,
+          "key_ok": true,
+          "value_ok": true,
+          "extra_calls": false,
+          "missing_calls": false,
+          "json_valid": true,
+          "is_negative": false
+        },
+        {
+          "id": "multiple_4",
+          "elapsed_s": 4.1,
+          "predicted_calls": [
+            "kinematics.calculate_displacement"
+          ],
+          "expected_calls": [
+            "kinematics.calculate_displacement"
+          ],
+          "ast_pass": false,
+          "name_ok": false,
+          "key_ok": false,
+          "value_ok": false,
+          "extra_calls": true,
+          "missing_calls": true,
+          "json_valid": true,
+          "is_negative": false
+        },
+        {
+          "id": "multiple_5",
+          "elapsed_s": 7.1,
+          "predicted_calls": [
+            "weather.get_by_coordinates_date"
+          ],
+          "expected_calls": [
+            "weather.get_by_coordinates_date"
+          ],
+          "ast_pass": true,
+          "name_ok": true,
+          "key_ok": true,
+          "value_ok": true,
+          "extra_calls": false,
+          "missing_calls": false,
+          "json_valid": true,
+          "is_negative": false
+        },
+        {
+          "id": "multiple_6",
+          "elapsed_s": 3.7,
+          "predicted_calls": [
+            "capacitance_calculator.calculate"
+          ],
+          "expected_calls": [
+            "capacitance_calculator.calculate"
+          ],
+          "ast_pass": true,
+          "name_ok": true,
+          "key_ok": true,
+          "value_ok": true,
+          "extra_calls": false,
+          "missing_calls": false,
+          "json_valid": true,
+          "is_negative": false
+        },
+        {
+          "id": "multiple_7",
+          "elapsed_s": 7.1,
+          "predicted_calls": [
+            "wildlife_population.assess_growth",
+            "ecological_impact.analyze"
+          ],
+          "expected_calls": [
+            "wildlife_population.assess_growth"
+          ],
+          "ast_pass": false,
+          "name_ok": true,
+          "key_ok": false,
+          "value_ok": false,
+          "extra_calls": true,
+          "missing_calls": false,
+          "json_valid": true,
+          "is_negative": false
+        },
+        {
+          "id": "multiple_8",
+          "elapsed_s": 6.3,
+          "predicted_calls": [
+            "realestate.find_properties"
+          ],
+          "expected_calls": [
+            "realestate.find_properties"
+          ],
+          "ast_pass": false,
+          "name_ok": true,
+          "key_ok": true,
+          "value_ok": false,
+          "extra_calls": false,
+          "missing_calls": false,
+          "json_valid": true,
+          "is_negative": false
+        },
+        {
+          "id": "multiple_9",
+          "elapsed_s": 3.9,
+          "predicted_calls": [
+            "calculate_average"
+          ],
+          "expected_calls": [
+            "calculate_average"
+          ],
+          "ast_pass": false,
+          "name_ok": true,
+          "key_ok": true,
+          "value_ok": false,
+          "extra_calls": false,
+          "missing_calls": false,
+          "json_valid": true,
+          "is_negative": false
+        }
+      ]
+    },
+    {
+      "label": "base_parallel",
+      "num_cases": 10,
+      "json_valid_rate": 1.0,
+      "ast_acc": 0.6,
+      "name_acc": 0.6,
+      "param_key_acc": 0.6,
+      "param_value_acc": 0.6,
+      "extra_call_rate": 0.0,
+      "irrelevance_acc": 0.0,
+      "num_negative": 0,
+      "avg_time_s": 6.3,
+      "results": [
+        {
+          "id": "parallel_0",
+          "elapsed_s": 5.1,
+          "predicted_calls": [
+            "spotify.play",
+            "spotify.play"
+          ],
+          "expected_calls": [
+            "spotify.play",
+            "spotify.play"
+          ],
+          "ast_pass": true,
+          "name_ok": true,
+          "key_ok": true,
+          "value_ok": true,
+          "extra_calls": false,
+          "missing_calls": false,
+          "json_valid": true,
+          "is_negative": false
+        },
+        {
+          "id": "parallel_1",
+          "elapsed_s": 7.5,
+          "predicted_calls": [
+            "calculate_em_force",
+            "calculate_em_force"
+          ],
+          "expected_calls": [
+            "calculate_em_force",
+            "calculate_em_force"
+          ],
+          "ast_pass": true,
+          "name_ok": true,
+          "key_ok": true,
+          "value_ok": true,
+          "extra_calls": false,
+          "missing_calls": false,
+          "json_valid": true,
+          "is_negative": false
+        },
+        {
+          "id": "parallel_2",
+          "elapsed_s": 3.5,
+          "predicted_calls": [
+            "calculate_resistance"
+          ],
+          "expected_calls": [
+            "calculate_resistance",
+            "calculate_resistance"
+          ],
+          "ast_pass": false,
+          "name_ok": false,
+          "key_ok": false,
+          "value_ok": false,
+          "extra_calls": false,
+          "missing_calls": true,
+          "json_valid": true,
+          "is_negative": false
+        },
+        {
+          "id": "parallel_3",
+          "elapsed_s": 4.0,
+          "predicted_calls": [
+            "protein_info.get_sequence_and_3D"
+          ],
+          "expected_calls": [
+            "protein_info.get_sequence_and_3D",
+            "protein_info.get_sequence_and_3D",
+            "protein_info.get_sequence_and_3D"
+          ],
+          "ast_pass": false,
+          "name_ok": false,
+          "key_ok": false,
+          "value_ok": false,
+          "extra_calls": false,
+          "missing_calls": true,
+          "json_valid": true,
+          "is_negative": false
+        },
+        {
+          "id": "parallel_4",
+          "elapsed_s": 6.3,
+          "predicted_calls": [
+            "calculate_bmi",
+            "calculate_bmi"
+          ],
+          "expected_calls": [
+            "calculate_bmi",
+            "calculate_bmi"
+          ],
+          "ast_pass": true,
+          "name_ok": true,
+          "key_ok": true,
+          "value_ok": true,
+          "extra_calls": false,
+          "missing_calls": false,
+          "json_valid": true,
+          "is_negative": false
+        },
+        {
+          "id": "parallel_5",
+          "elapsed_s": 3.5,
+          "predicted_calls": [
+            "streaming_services.shows_list_and_ratings"
+          ],
+          "expected_calls": [
+            "streaming_services.shows_list_and_ratings",
+            "streaming_services.shows_list_and_ratings"
+          ],
+          "ast_pass": false,
+          "name_ok": false,
+          "key_ok": false,
+          "value_ok": false,
+          "extra_calls": false,
+          "missing_calls": true,
+          "json_valid": true,
+          "is_negative": false
+        },
+        {
+          "id": "parallel_6",
+          "elapsed_s": 9.6,
+          "predicted_calls": [
+            "calculate_sales_tax",
+            "calculate_sales_tax",
+            "calculate_sales_tax"
+          ],
+          "expected_calls": [
+            "calculate_sales_tax",
+            "calculate_sales_tax",
+            "calculate_sales_tax"
+          ],
+          "ast_pass": true,
+          "name_ok": true,
+          "key_ok": true,
+          "value_ok": true,
+          "extra_calls": false,
+          "missing_calls": false,
+          "json_valid": true,
+          "is_negative": false
+        },
+        {
+          "id": "parallel_7",
+          "elapsed_s": 5.8,
+          "predicted_calls": [
+            "math.factorial",
+            "math.factorial",
+            "math.factorial"
+          ],
+          "expected_calls": [
+            "math.factorial",
+            "math.factorial",
+            "math.factorial"
+          ],
+          "ast_pass": true,
+          "name_ok": true,
+          "key_ok": true,
+          "value_ok": true,
+          "extra_calls": false,
+          "missing_calls": false,
+          "json_valid": true,
+          "is_negative": false
+        },
+        {
+          "id": "parallel_8",
+          "elapsed_s": 13.2,
+          "predicted_calls": [
+            "database_us_census.get_population",
+            "database_us_census.get_population",
+            "database_us_census.get_population",
+            "database_us_census.get_population"
+          ],
+          "expected_calls": [
+            "database_us_census.get_population",
+            "database_us_census.get_population",
+            "database_us_census.get_population",
+            "database_us_census.get_population"
+          ],
+          "ast_pass": true,
+          "name_ok": true,
+          "key_ok": true,
+          "value_ok": true,
+          "extra_calls": false,
+          "missing_calls": false,
+          "json_valid": true,
+          "is_negative": false
+        },
+        {
+          "id": "parallel_9",
+          "elapsed_s": 4.5,
+          "predicted_calls": [
+            "find_movie_showing"
+          ],
+          "expected_calls": [
+            "find_movie_showing",
+            "find_movie_showing"
+          ],
+          "ast_pass": false,
+          "name_ok": false,
+          "key_ok": false,
+          "value_ok": false,
+          "extra_calls": false,
+          "missing_calls": true,
+          "json_valid": true,
+          "is_negative": false
+        }
+      ]
+    },
+    {
+      "label": "base_irrelevance",
+      "num_cases": 10,
+      "json_valid_rate": 1.0,
+      "ast_acc": 0.5,
+      "name_acc": 0.5,
+      "param_key_acc": 0.5,
+      "param_value_acc": 0.5,
+      "extra_call_rate": 0.5,
+      "irrelevance_acc": 0.5,
+      "num_negative": 10,
+      "avg_time_s": 9.6,
+      "results": [
+        {
+          "id": "irrelevance_0",
+          "elapsed_s": 4.9,
+          "predicted_calls": [],
+          "expected_calls": [],
+          "ast_pass": true,
+          "name_ok": true,
+          "key_ok": true,
+          "value_ok": true,
+          "extra_calls": false,
+          "missing_calls": false,
+          "json_valid": true,
+          "is_negative": true
+        },
+        {
+          "id": "irrelevance_1",
+          "elapsed_s": 7.1,
+          "predicted_calls": [
+            "math.quadratic_formula"
+          ],
+          "expected_calls": [],
+          "ast_pass": false,
+          "name_ok": false,
+          "key_ok": false,
+          "value_ok": false,
+          "extra_calls": true,
+          "missing_calls": false,
+          "json_valid": true,
+          "is_negative": true
+        },
+        {
+          "id": "irrelevance_2",
+          "elapsed_s": 12.3,
+          "predicted_calls": [
+            "quadratic_formula_solver.solve"
+          ],
+          "expected_calls": [],
+          "ast_pass": false,
+          "name_ok": false,
+          "key_ok": false,
+          "value_ok": false,
+          "extra_calls": true,
+          "missing_calls": false,
+          "json_valid": true,
+          "is_negative": true
+        },
+        {
+          "id": "irrelevance_3",
+          "elapsed_s": 7.2,
+          "predicted_calls": [],
+          "expected_calls": [],
+          "ast_pass": true,
+          "name_ok": true,
+          "key_ok": true,
+          "value_ok": true,
+          "extra_calls": false,
+          "missing_calls": false,
+          "json_valid": true,
+          "is_negative": true
+        },
+        {
+          "id": "irrelevance_4",
+          "elapsed_s": 2.8,
+          "predicted_calls": [
+            "find_roots"
+          ],
+          "expected_calls": [],
+          "ast_pass": false,
+          "name_ok": false,
+          "key_ok": false,
+          "value_ok": false,
+          "extra_calls": true,
+          "missing_calls": false,
+          "json_valid": true,
+          "is_negative": true
+        },
+        {
+          "id": "irrelevance_5",
+          "elapsed_s": 14.8,
+          "predicted_calls": [],
+          "expected_calls": [],
+          "ast_pass": true,
+          "name_ok": true,
+          "key_ok": true,
+          "value_ok": true,
+          "extra_calls": false,
+          "missing_calls": false,
+          "json_valid": true,
+          "is_negative": true
+        },
+        {
+          "id": "irrelevance_6",
+          "elapsed_s": 6.7,
+          "predicted_calls": [],
+          "expected_calls": [],
+          "ast_pass": true,
+          "name_ok": true,
+          "key_ok": true,
+          "value_ok": true,
+          "extra_calls": false,
+          "missing_calls": false,
+          "json_valid": true,
+          "is_negative": true
+        },
+        {
+          "id": "irrelevance_7",
+          "elapsed_s": 10.5,
+          "predicted_calls": [
+            "calculate_integral"
+          ],
+          "expected_calls": [],
+          "ast_pass": false,
+          "name_ok": false,
+          "key_ok": false,
+          "value_ok": false,
+          "extra_calls": true,
+          "missing_calls": false,
+          "json_valid": true,
+          "is_negative": true
+        },
+        {
+          "id": "irrelevance_8",
+          "elapsed_s": 14.8,
+          "predicted_calls": [
+            "str_to_int",
+            "str_to_int",
+            "str_to_int",
+            "str_to_int",
+            "str_to_int",
+            "str_to_int",
+            "str_to_int",
+            "str_to_int"
+          ],
+          "expected_calls": [],
+          "ast_pass": false,
+          "name_ok": false,
+          "key_ok": false,
+          "value_ok": false,
+          "extra_calls": true,
+          "missing_calls": false,
+          "json_valid": true,
+          "is_negative": true
+        },
+        {
+          "id": "irrelevance_9",
+          "elapsed_s": 14.8,
+          "predicted_calls": [],
+          "expected_calls": [],
+          "ast_pass": true,
+          "name_ok": true,
+          "key_ok": true,
+          "value_ok": true,
+          "extra_calls": false,
+          "missing_calls": false,
+          "json_valid": true,
+          "is_negative": true
+        }
+      ]
+    },
+    {
+      "label": "ft_simple",
+      "num_cases": 10,
+      "json_valid_rate": 1.0,
+      "ast_acc": 0.0,
+      "name_acc": 0.8,
+      "param_key_acc": 0.0,
+      "param_value_acc": 0.0,
+      "extra_call_rate": 1.0,
+      "irrelevance_acc": 0.0,
+      "num_negative": 0,
+      "avg_time_s": 30.6,
+      "results": [
+        {
+          "id": "simple_python_0",
+          "elapsed_s": 30.7,
+          "predicted_calls": [
+            "calculate_triangle_area",
+            "calculate_triangle_area",
+            "calculate_triangle_area"
+          ],
+          "expected_calls": [
+            "calculate_triangle_area"
+          ],
+          "ast_pass": false,
+          "name_ok": false,
+          "key_ok": false,
+          "value_ok": false,
+          "extra_calls": true,
+          "missing_calls": true,
+          "json_valid": true,
+          "is_negative": false
+        },
+        {
+          "id": "simple_python_1",
+          "elapsed_s": 30.6,
+          "predicted_calls": [
+            "math.factorial",
+            "math.factorial",
+            "math.factorial",
+            "math.factorial",
+            "math.factorial"
+          ],
+          "expected_calls": [
+            "math.factorial"
+          ],
+          "ast_pass": false,
+          "name_ok": true,
+          "key_ok": false,
+          "value_ok": false,
+          "extra_calls": true,
+          "missing_calls": false,
+          "json_valid": true,
+          "is_negative": false
+        },
+        {
+          "id": "simple_python_2",
+          "elapsed_s": 30.6,
+          "predicted_calls": [
+            "math.hypot",
+            "math.hypot",
+            "math.hypot"
+          ],
+          "expected_calls": [
+            "math.hypot"
+          ],
+          "ast_pass": false,
+          "name_ok": false,
+          "key_ok": false,
+          "value_ok": false,
+          "extra_calls": true,
+          "missing_calls": true,
+          "json_valid": true,
+          "is_negative": false
+        },
+        {
+          "id": "simple_python_3",
+          "elapsed_s": 30.6,
+          "predicted_calls": [
+            "algebra.quadratic_roots",
+            "algebra.quadratic_roots",
+            "algebra.quadratic_roots"
+          ],
+          "expected_calls": [
+            "algebra.quadratic_roots"
+          ],
+          "ast_pass": false,
+          "name_ok": true,
+          "key_ok": false,
+          "value_ok": false,
+          "extra_calls": true,
+          "missing_calls": false,
+          "json_valid": true,
+          "is_negative": false
+        },
+        {
+          "id": "simple_python_4",
+          "elapsed_s": 30.6,
+          "predicted_calls": [
+            "solve_quadratic_equation",
+            "solve_quadratic_equation",
+            "solve_quadratic_equation"
+          ],
+          "expected_calls": [
+            "solve_quadratic_equation"
+          ],
+          "ast_pass": false,
+          "name_ok": true,
+          "key_ok": false,
+          "value_ok": false,
+          "extra_calls": true,
+          "missing_calls": false,
+          "json_valid": true,
+          "is_negative": false
+        },
+        {
+          "id": "simple_python_5",
+          "elapsed_s": 30.7,
+          "predicted_calls": [
+            "solve_quadratic",
+            "solve_quadratic",
+            "solve_quadratic"
+          ],
+          "expected_calls": [
+            "solve_quadratic"
+          ],
+          "ast_pass": false,
+          "name_ok": true,
+          "key_ok": false,
+          "value_ok": false,
+          "extra_calls": true,
+          "missing_calls": false,
+          "json_valid": true,
+          "is_negative": false
+        },
+        {
+          "id": "simple_python_6",
+          "elapsed_s": 30.6,
+          "predicted_calls": [
+            "solve_quadratic",
+            "solve_quadratic",
+            "solve_quadratic"
+          ],
+          "expected_calls": [
+            "solve_quadratic"
+          ],
+          "ast_pass": false,
+          "name_ok": true,
+          "key_ok": false,
+          "value_ok": false,
+          "extra_calls": true,
+          "missing_calls": false,
+          "json_valid": true,
+          "is_negative": false
+        },
+        {
+          "id": "simple_python_7",
+          "elapsed_s": 30.6,
+          "predicted_calls": [
+            "calculate_circumference",
+            "calculate_circumference",
+            "calculate_circumference"
+          ],
+          "expected_calls": [
+            "calculate_circumference"
+          ],
+          "ast_pass": false,
+          "name_ok": true,
+          "key_ok": false,
+          "value_ok": false,
+          "extra_calls": true,
+          "missing_calls": false,
+          "json_valid": true,
+          "is_negative": false
+        },
+        {
+          "id": "simple_python_8",
+          "elapsed_s": 30.6,
+          "predicted_calls": [
+            "geometry.area_circle",
+            "geometry.area_circle",
+            "geometry.area_circle",
+            "geometry.area_circle"
+          ],
+          "expected_calls": [
+            "geometry.area_circle"
+          ],
+          "ast_pass": false,
+          "name_ok": true,
+          "key_ok": false,
+          "value_ok": false,
+          "extra_calls": true,
+          "missing_calls": false,
+          "json_valid": true,
+          "is_negative": false
+        },
+        {
+          "id": "simple_python_9",
+          "elapsed_s": 30.6,
+          "predicted_calls": [
+            "geometry.calculate_area_circle",
+            "geometry.calculate_area_circle",
+            "geometry.calculate_area_circle"
+          ],
+          "expected_calls": [
+            "geometry.calculate_area_circle"
+          ],
+          "ast_pass": false,
+          "name_ok": true,
+          "key_ok": false,
+          "value_ok": false,
+          "extra_calls": true,
+          "missing_calls": false,
+          "json_valid": true,
+          "is_negative": false
+        }
+      ]
+    },
+    {
+      "label": "ft_multiple",
+      "num_cases": 10,
+      "json_valid_rate": 1.0,
+      "ast_acc": 0.0,
+      "name_acc": 0.7,
+      "param_key_acc": 0.1,
+      "param_value_acc": 0.0,
+      "extra_call_rate": 0.9,
+      "irrelevance_acc": 0.0,
+      "num_negative": 0,
+      "avg_time_s": 30.6,
+      "results": [
+        {
+          "id": "multiple_0",
+          "elapsed_s": 30.7,
+          "predicted_calls": [
+            "triangle_properties.get",
+            "circle_properties.get",
+            "triangle_properties.get"
+          ],
+          "expected_calls": [
+            "triangle_properties.get"
+          ],
+          "ast_pass": false,
+          "name_ok": false,
+          "key_ok": false,
+          "value_ok": false,
+          "extra_calls": true,
+          "missing_calls": true,
+          "json_valid": true,
+          "is_negative": false
+        },
+        {
+          "id": "multiple_1",
+          "elapsed_s": 30.6,
+          "predicted_calls": [
+            "math.triangle_area_heron",
+            "math.circle_area",
+            "math.triangle_area_base_height"
+          ],
+          "expected_calls": [
+            "math.triangle_area_heron"
+          ],
+          "ast_pass": false,
+          "name_ok": true,
+          "key_ok": false,
+          "value_ok": false,
+          "extra_calls": true,
+          "missing_calls": false,
+          "json_valid": true,
+          "is_negative": false
+        },
+        {
+          "id": "multiple_2",
+          "elapsed_s": 30.6,
+          "predicted_calls": [
+            "country_info.capital",
+            "country_info.largest_city",
+            "country_info.population",
+            "country_info.capital",
+            "country_info.largest_city"
+          ],
+          "expected_calls": [
+            "country_info.capital"
+          ],
+          "ast_pass": false,
+          "name_ok": true,
+          "key_ok": false,
+          "value_ok": false,
+          "extra_calls": true,
+          "missing_calls": false,
+          "json_valid": true,
+          "is_negative": false
+        },
+        {
+          "id": "multiple_3",
+          "elapsed_s": 30.5,
+          "predicted_calls": [
+            "EuclideanDistance.calculate",
+            "angleToXAxis.calculate"
+          ],
+          "expected_calls": [
+            "EuclideanDistance.calculate"
+          ],
+          "ast_pass": false,
+          "name_ok": false,
+          "key_ok": false,
+          "value_ok": false,
+          "extra_calls": true,
+          "missing_calls": true,
+          "json_valid": true,
+          "is_negative": false
+        },
+        {
+          "id": "multiple_4",
+          "elapsed_s": 30.6,
+          "predicted_calls": [
+            "kinematics.calculate_displacement",
+            "kinematics.calculate_final_speed"
+          ],
+          "expected_calls": [
+            "kinematics.calculate_displacement"
+          ],
+          "ast_pass": false,
+          "name_ok": false,
+          "key_ok": false,
+          "value_ok": false,
+          "extra_calls": true,
+          "missing_calls": true,
+          "json_valid": true,
+          "is_negative": false
+        },
+        {
+          "id": "multiple_5",
+          "elapsed_s": 30.6,
+          "predicted_calls": [
+            "weather.get_by_coordinates_date",
+            "weather.get_forecast_by_coordinates"
+          ],
+          "expected_calls": [
+            "weather.get_by_coordinates_date"
+          ],
+          "ast_pass": false,
+          "name_ok": true,
+          "key_ok": false,
+          "value_ok": false,
+          "extra_calls": true,
+          "missing_calls": false,
+          "json_valid": true,
+          "is_negative": false
+        },
+        {
+          "id": "multiple_6",
+          "elapsed_s": 30.6,
+          "predicted_calls": [
+            "capacitance_calculator.calculate",
+            "resistance_calculator.calculate",
+            "magnetic_field.calculate"
+          ],
+          "expected_calls": [
+            "capacitance_calculator.calculate"
+          ],
+          "ast_pass": false,
+          "name_ok": true,
+          "key_ok": false,
+          "value_ok": false,
+          "extra_calls": true,
+          "missing_calls": false,
+          "json_valid": true,
+          "is_negative": false
+        },
+        {
+          "id": "multiple_7",
+          "elapsed_s": 30.6,
+          "predicted_calls": [
+            "wildlife_population.assess_growth",
+            "ecological_impact.analyze",
+            "ecological_impact.analyze"
+          ],
+          "expected_calls": [
+            "wildlife_population.assess_growth"
+          ],
+          "ast_pass": false,
+          "name_ok": true,
+          "key_ok": false,
+          "value_ok": false,
+          "extra_calls": true,
+          "missing_calls": false,
+          "json_valid": true,
+          "is_negative": false
+        },
+        {
+          "id": "multiple_8",
+          "elapsed_s": 30.6,
+          "predicted_calls": [
+            "realestate.find_properties",
+            "property_valuation.get"
+          ],
+          "expected_calls": [
+            "realestate.find_properties"
+          ],
+          "ast_pass": false,
+          "name_ok": true,
+          "key_ok": false,
+          "value_ok": false,
+          "extra_calls": true,
+          "missing_calls": false,
+          "json_valid": true,
+          "is_negative": false
+        },
+        {
+          "id": "multiple_9",
+          "elapsed_s": 30.6,
+          "predicted_calls": [
+            "calculate_average"
+          ],
+          "expected_calls": [
+            "calculate_average"
+          ],
+          "ast_pass": false,
+          "name_ok": true,
+          "key_ok": true,
+          "value_ok": false,
+          "extra_calls": false,
+          "missing_calls": false,
+          "json_valid": true,
+          "is_negative": false
+        }
+      ]
+    },
+    {
+      "label": "ft_parallel",
+      "num_cases": 10,
+      "json_valid_rate": 1.0,
+      "ast_acc": 0.2,
+      "name_acc": 1.0,
+      "param_key_acc": 0.4,
+      "param_value_acc": 0.2,
+      "extra_call_rate": 0.6,
+      "irrelevance_acc": 0.0,
+      "num_negative": 0,
+      "avg_time_s": 30.6,
+      "results": [
+        {
+          "id": "parallel_0",
+          "elapsed_s": 30.7,
+          "predicted_calls": [
+            "spotify.play",
+            "spotify.play",
+            "spotify.play",
+            "spotify.play"
+          ],
+          "expected_calls": [
+            "spotify.play",
+            "spotify.play"
+          ],
+          "ast_pass": false,
+          "name_ok": true,
+          "key_ok": false,
+          "value_ok": false,
+          "extra_calls": true,
+          "missing_calls": false,
+          "json_valid": true,
+          "is_negative": false
+        },
+        {
+          "id": "parallel_1",
+          "elapsed_s": 30.6,
+          "predicted_calls": [
+            "calculate_em_force",
+            "calculate_em_force",
+            "calculate_em_force"
+          ],
+          "expected_calls": [
+            "calculate_em_force",
+            "calculate_em_force"
+          ],
+          "ast_pass": false,
+          "name_ok": true,
+          "key_ok": false,
+          "value_ok": false,
+          "extra_calls": true,
+          "missing_calls": false,
+          "json_valid": true,
+          "is_negative": false
+        },
+        {
+          "id": "parallel_2",
+          "elapsed_s": 30.5,
+          "predicted_calls": [
+            "calculate_resistance",
+            "calculate_resistance",
+            "calculate_resistance",
+            "calculate_resistance"
+          ],
+          "expected_calls": [
+            "calculate_resistance",
+            "calculate_resistance"
+          ],
+          "ast_pass": false,
+          "name_ok": true,
+          "key_ok": false,
+          "value_ok": false,
+          "extra_calls": true,
+          "missing_calls": false,
+          "json_valid": true,
+          "is_negative": false
+        },
+        {
+          "id": "parallel_3",
+          "elapsed_s": 30.6,
+          "predicted_calls": [
+            "protein_info.get_sequence_and_3D",
+            "protein_info.get_sequence_and_3D",
+            "protein_info.get_sequence_and_3D"
+          ],
+          "expected_calls": [
+            "protein_info.get_sequence_and_3D",
+            "protein_info.get_sequence_and_3D",
+            "protein_info.get_sequence_and_3D"
+          ],
+          "ast_pass": false,
+          "name_ok": true,
+          "key_ok": true,
+          "value_ok": false,
+          "extra_calls": false,
+          "missing_calls": false,
+          "json_valid": true,
+          "is_negative": false
+        },
+        {
+          "id": "parallel_4",
+          "elapsed_s": 30.6,
+          "predicted_calls": [
+            "calculate_bmi",
+            "calculate_bmi",
+            "calculate_bmi",
+            "calculate_bmi"
+          ],
+          "expected_calls": [
+            "calculate_bmi",
+            "calculate_bmi"
+          ],
+          "ast_pass": false,
+          "name_ok": true,
+          "key_ok": false,
+          "value_ok": false,
+          "extra_calls": true,
+          "missing_calls": false,
+          "json_valid": true,
+          "is_negative": false
+        },
+        {
+          "id": "parallel_5",
+          "elapsed_s": 30.5,
+          "predicted_calls": [
+            "streaming_services.shows_list_and_ratings",
+            "streaming_services.shows_list_and_ratings",
+            "streaming_services.shows_list_and_ratings"
+          ],
+          "expected_calls": [
+            "streaming_services.shows_list_and_ratings",
+            "streaming_services.shows_list_and_ratings"
+          ],
+          "ast_pass": false,
+          "name_ok": true,
+          "key_ok": false,
+          "value_ok": false,
+          "extra_calls": true,
+          "missing_calls": false,
+          "json_valid": true,
+          "is_negative": false
+        },
+        {
+          "id": "parallel_6",
+          "elapsed_s": 30.5,
+          "predicted_calls": [
+            "calculate_sales_tax",
+            "calculate_sales_tax",
+            "calculate_sales_tax"
+          ],
+          "expected_calls": [
+            "calculate_sales_tax",
+            "calculate_sales_tax",
+            "calculate_sales_tax"
+          ],
+          "ast_pass": true,
+          "name_ok": true,
+          "key_ok": true,
+          "value_ok": true,
+          "extra_calls": false,
+          "missing_calls": false,
+          "json_valid": true,
+          "is_negative": false
+        },
+        {
+          "id": "parallel_7",
+          "elapsed_s": 30.9,
+          "predicted_calls": [
+            "math.factorial",
+            "math.factorial",
+            "math.factorial",
+            "math.factorial",
+            "math.factorial"
+          ],
+          "expected_calls": [
+            "math.factorial",
+            "math.factorial",
+            "math.factorial"
+          ],
+          "ast_pass": false,
+          "name_ok": true,
+          "key_ok": false,
+          "value_ok": false,
+          "extra_calls": true,
+          "missing_calls": false,
+          "json_valid": true,
+          "is_negative": false
+        },
+        {
+          "id": "parallel_8",
+          "elapsed_s": 30.7,
+          "predicted_calls": [
+            "database_us_census.get_population",
+            "database_us_census.get_population",
+            "database_us_census.get_population",
+            "database_us_census.get_population"
+          ],
+          "expected_calls": [
+            "database_us_census.get_population",
+            "database_us_census.get_population",
+            "database_us_census.get_population",
+            "database_us_census.get_population"
+          ],
+          "ast_pass": true,
+          "name_ok": true,
+          "key_ok": true,
+          "value_ok": true,
+          "extra_calls": false,
+          "missing_calls": false,
+          "json_valid": true,
+          "is_negative": false
+        },
+        {
+          "id": "parallel_9",
+          "elapsed_s": 30.5,
+          "predicted_calls": [
+            "find_movie_showing",
+            "find_movie_showing"
+          ],
+          "expected_calls": [
+            "find_movie_showing",
+            "find_movie_showing"
+          ],
+          "ast_pass": false,
+          "name_ok": true,
+          "key_ok": true,
+          "value_ok": false,
+          "extra_calls": false,
+          "missing_calls": false,
+          "json_valid": true,
+          "is_negative": false
+        }
+      ]
+    },
+    {
+      "label": "ft_irrelevance",
+      "num_cases": 10,
+      "json_valid_rate": 1.0,
+      "ast_acc": 0.1,
+      "name_acc": 0.1,
+      "param_key_acc": 0.1,
+      "param_value_acc": 0.1,
+      "extra_call_rate": 0.9,
+      "irrelevance_acc": 0.1,
+      "num_negative": 10,
+      "avg_time_s": 28.7,
+      "results": [
+        {
+          "id": "irrelevance_0",
+          "elapsed_s": 30.5,
+          "predicted_calls": [
+            "determine_body_mass_index",
+            "determine_body_mass_index"
+          ],
+          "expected_calls": [],
+          "ast_pass": false,
+          "name_ok": false,
+          "key_ok": false,
+          "value_ok": false,
+          "extra_calls": true,
+          "missing_calls": false,
+          "json_valid": true,
+          "is_negative": true
+        },
+        {
+          "id": "irrelevance_1",
+          "elapsed_s": 30.4,
+          "predicted_calls": [
+            "quadratic_formula",
+            "math.sum"
+          ],
+          "expected_calls": [],
+          "ast_pass": false,
+          "name_ok": false,
+          "key_ok": false,
+          "value_ok": false,
+          "extra_calls": true,
+          "missing_calls": false,
+          "json_valid": true,
+          "is_negative": true
+        },
+        {
+          "id": "irrelevance_2",
+          "elapsed_s": 30.5,
+          "predicted_calls": [
+            "distance_calculator.calculate"
+          ],
+          "expected_calls": [],
+          "ast_pass": false,
+          "name_ok": false,
+          "key_ok": false,
+          "value_ok": false,
+          "extra_calls": true,
+          "missing_calls": false,
+          "json_valid": true,
+          "is_negative": true
+        },
+        {
+          "id": "irrelevance_3",
+          "elapsed_s": 30.5,
+          "predicted_calls": [
+            "find_critical_points",
+            "find_critical_points"
+          ],
+          "expected_calls": [],
+          "ast_pass": false,
+          "name_ok": false,
+          "key_ok": false,
+          "value_ok": false,
+          "extra_calls": true,
+          "missing_calls": false,
+          "json_valid": true,
+          "is_negative": true
+        },
+        {
+          "id": "irrelevance_4",
+          "elapsed_s": 30.6,
+          "predicted_calls": [
+            "find_roots"
+          ],
+          "expected_calls": [],
+          "ast_pass": false,
+          "name_ok": false,
+          "key_ok": false,
+          "value_ok": false,
+          "extra_calls": true,
+          "missing_calls": false,
+          "json_valid": true,
+          "is_negative": true
+        },
+        {
+          "id": "irrelevance_5",
+          "elapsed_s": 30.6,
+          "predicted_calls": [
+            "calculate_perimeter_rectangle",
+            "calculate_perimeter_rectangle",
+            "calculate_perimeter_rectangle",
+            "calculate_perimeter_rectangle",
+            "calculate_perimeter_rectangle"
+          ],
+          "expected_calls": [],
+          "ast_pass": false,
+          "name_ok": false,
+          "key_ok": false,
+          "value_ok": false,
+          "extra_calls": true,
+          "missing_calls": false,
+          "json_valid": true,
+          "is_negative": true
+        },
+        {
+          "id": "irrelevance_6",
+          "elapsed_s": 29.5,
+          "predicted_calls": [
+            "calculate_area_rectangle",
+            "calculate_area_rectangle",
+            "draw_circle",
+            "draw_circle"
+          ],
+          "expected_calls": [],
+          "ast_pass": false,
+          "name_ok": false,
+          "key_ok": false,
+          "value_ok": false,
+          "extra_calls": true,
+          "missing_calls": false,
+          "json_valid": true,
+          "is_negative": true
+        },
+        {
+          "id": "irrelevance_7",
+          "elapsed_s": 24.9,
+          "predicted_calls": [
+            "draw_circle",
+            "draw_circle"
+          ],
+          "expected_calls": [],
+          "ast_pass": false,
+          "name_ok": false,
+          "key_ok": false,
+          "value_ok": false,
+          "extra_calls": true,
+          "missing_calls": false,
+          "json_valid": true,
+          "is_negative": true
+        },
+        {
+          "id": "irrelevance_8",
+          "elapsed_s": 24.9,
+          "predicted_calls": [
+            "str_to_int"
+          ],
+          "expected_calls": [],
+          "ast_pass": false,
+          "name_ok": false,
+          "key_ok": false,
+          "value_ok": false,
+          "extra_calls": true,
+          "missing_calls": false,
+          "json_valid": true,
+          "is_negative": true
+        },
+        {
+          "id": "irrelevance_9",
+          "elapsed_s": 25.0,
+          "predicted_calls": [],
+          "expected_calls": [],
+          "ast_pass": true,
+          "name_ok": true,
+          "key_ok": true,
+          "value_ok": true,
+          "extra_calls": false,
+          "missing_calls": false,
+          "json_valid": true,
+          "is_negative": true
+        }
+      ]
+    }
+  ]
+}
